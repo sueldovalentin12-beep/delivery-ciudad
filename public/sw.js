@@ -5,7 +5,7 @@
  * - Archivos que no cambian (/_next/static, íconos): primero lo guardado.
  * - Todo lo demás (datos de Next, API): siempre a la red, sin guardar.
  */
-const VERSION = "altoque-v3";
+const VERSION = "altoque-v4";
 const CORE_CACHE = `${VERSION}-paginas`;
 const ASSET_CACHE = `${VERSION}-archivos`;
 

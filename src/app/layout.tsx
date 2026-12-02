@@ -5,6 +5,7 @@ import "./globals.css";
 import { BottomNav } from "@/components/bottom-nav";
 import { CartProvider } from "@/lib/cart";
 import { ServiceWorkerRegister } from "@/components/sw-register";
+import { Splash } from "@/components/splash";
 import { appConfig } from "@/lib/config";
 
 const geistSans = Geist({
@@ -45,6 +46,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           </Suspense>
         </CartProvider>
         <ServiceWorkerRegister />
+        <Splash />
       </body>
     </html>
   );
